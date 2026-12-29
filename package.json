@@ -1,0 +1,14 @@
+{
+  "name": "sports-data-webhooks-examples",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/e2e.test.mjs",
+    "mock": "node mock/feed.mjs",
+    "receiver": "node examples/receiver.mjs",
+    "forward": "node src/forwarder.mjs"
+  },
+  "license": "MIT"
+}
